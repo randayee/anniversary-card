@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy Anniversary ❤️</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Video Background -->
+  <video autoplay muted loop playsinline id="bg-video">
+    <source src="assets/pug-anni-01.mp4" type="video/mp4" />
+    Your browser does not support HTML5 video.
+  </video>
+  <div class="overlay" aria-hidden="true"></div>
+
+  <!-- Greeting -->
+  <div class="greeting" aria-live="polite">
+    <h1>Happy Anniversary, Kaye 💘</h1>
+    <p class="type">A little note from me to you…</p>
+  </div>
+
+  <!-- CTA -->
+  <button id="open-btn" class="open-button" aria-controls="card-content" aria-expanded="false">
+    Open Message
+  </button>
+
+  <!-- Floating hearts -->
+  <div class="hearts" id="hearts"></div>
+
+  <!-- The Card -->
+  <section class="card" id="card-content" role="dialog" aria-modal="true" aria-label="Anniversary message">
+    <button id="close-btn" class="close-button" aria-label="Close message">&times;</button>
+
+    <h2>To My Favorite Person</h2>
+
+    <p>Another year of us - Thank you for being my friend, bestfriend, and partner, it's been an incredible 9 years.</p>
+    <p>From evenings with Poppy, Saturday sushi dates, and everything in between — you make the little things matter the most. We're taking that next step in our relationship with finding our home together, I can't wait when I don't have to leave you as home isn't home without you.</p>
+    <p>I’m proud of who you are and everything you do. Your strength, your heart, and your compassion blow me away, every single day. Not many know what you have to go through each day at work and at home, but just know you're a strong and I'm here to support you whenever you need it.</p>
+    <p>Here’s to us - to the memories we’ve made and all the ones we haven’t yet. I can’t wait for what’s next, together ❤️</p>
+
+    <p class="signature">Love, always —<br />Randall</p>
+  </section>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
