@@ -5,9 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Happy Anniversary ❤️</title>
 
-  <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
-  <!-- CSS -->
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -26,11 +24,14 @@
 
   <!-- CTA -->
   <button id="open-btn" class="open-button" aria-controls="card-content" aria-expanded="false">
-    Open Message
+    Open the Message
   </button>
 
-  <!-- Floating hearts -->
+  <!-- Burst hearts on open (optional) -->
   <div class="hearts" id="hearts"></div>
+
+  <!-- Floating icons layer (continuous) -->
+  <div class="float-layer" id="float-layer" aria-hidden="true"></div>
 
   <!-- The Card -->
   <section class="card" id="card-content" role="dialog" aria-modal="true" aria-label="Anniversary message">
@@ -46,7 +47,6 @@
     <p class="signature">Love, always —<br />Randall</p>
   </section>
 
-  <!-- JS -->
   <script src="script.js"></script>
 </body>
 </html>
